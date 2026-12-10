@@ -1,0 +1,18 @@
+{
+  "name": "4d-payout-calculator",
+  "version": "1.0.0",
+  "description": "Dependency-free 4D number maths for Malaysia and Singapore: permutations, iBox/mBox splits, prize tables, theoretical return and hit probability.",
+  "main": "index.js",
+  "bin": { "4d-payout": "cli.js" },
+  "files": ["index.js", "cli.js", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test test.js"
+  },
+  "keywords": ["4d", "malaysia", "singapore", "calculator", "permutations", "ibox", "statistics", "probability"],
+  "homepage": "https://lotto4d.org",
+  "repository": { "type": "git", "url": "git+https://github.com/lotto4dorg/4d-payout-calculator.git" },
+  "bugs": { "url": "https://github.com/lotto4dorg/4d-payout-calculator/issues" },
+  "author": "Lotto 4D <hello@lotto4d.org> (https://lotto4d.org)",
+  "license": "MIT",
+  "engines": { "node": ">=16" }
+}
